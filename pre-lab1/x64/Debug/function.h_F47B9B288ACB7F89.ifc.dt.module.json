@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "pre-lab1\\x64\\Debug\\function.obj",
+            "outputs": [
+                "pre-lab1\\x64\\Debug\\function.h_F47B9B288ACB7F89.ifc.dt.module.json",
+                "pre-lab1\\x64\\Debug\\function.h_F47B9B288ACB7F89.ifc.dt.d.json",
+                "pre-lab1\\x64\\Debug\\function.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\OOP\\lessons\\Week2\\pre-lab1\\function.h",
+                    "source-path": "c:\\oop\\lessons\\week2\\pre-lab1\\function.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

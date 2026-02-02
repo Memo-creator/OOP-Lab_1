@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "pre-lab1\\x64\\Debug\\function.h.obj",
+            "outputs": [
+                "C:\\OOP\\lessons\\Week2\\pre-lab1\\pre-lab1\\x64\\Debug\\vc145.pdb",
+                "pre-lab1\\x64\\Debug\\",
+                "C:\\OOP\\lessons\\Week2\\pre-lab1\\pre-lab1\\x64\\Debug\\function.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "function.h",
+                    "source-path": "c:\\oop\\lessons\\week2\\pre-lab1\\function.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
